@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./header.png" width="100%" />
+<img src="./header.webp" width="100%" />
 
 ### Hi! 👋 I'm mincha (boiledSANS)
 
