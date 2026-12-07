@@ -1,10 +1,14 @@
+<div align="center">
+
+<img src="./header.png" width="100%" />
+
 ### Hi! 👋 I'm mincha (boiledSANS)
 
-<img src="./profile/header.webp" width="100%" />
+[mincha.dev](https://mincha.dev)
 
-portfolio : [mincha.dev](https://mincha.dev)
-
-<br>
+<br/>
 
 <img src="./profile/github-stats.svg" height="160" />
 <img src="./profile/top-langs.svg" height="160" />
+
+</div>
